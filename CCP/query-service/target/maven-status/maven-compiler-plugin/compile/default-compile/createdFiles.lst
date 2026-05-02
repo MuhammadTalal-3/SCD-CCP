@@ -1,0 +1,4 @@
+com\example\query_service\repository\IOCRepository.class
+com\example\query_service\entity\IOCEntity.class
+com\example\query_service\controller\IOCController.class
+com\example\query_service\QueryServiceApplication.class

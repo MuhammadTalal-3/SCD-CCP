@@ -1,0 +1,3 @@
+com\example\extraction_service\ExtractionServiceApplication.class
+com\example\extraction_service\service\ExtractionProcessor.class
+com\example\extraction_service\config\KafkaConfig.class

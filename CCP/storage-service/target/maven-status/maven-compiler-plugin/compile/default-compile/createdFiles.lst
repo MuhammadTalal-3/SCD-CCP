@@ -1,0 +1,4 @@
+com\example\storage_service\repository\IOCRepository.class
+com\example\storage_service\entity\IOCEntity.class
+com\example\storage_service\service\StorageProcessor.class
+com\example\storage_service\StorageServiceApplication.class

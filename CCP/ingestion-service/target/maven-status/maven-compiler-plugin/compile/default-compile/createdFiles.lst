@@ -1,0 +1,5 @@
+com\example\ingestion_service\IngestionServiceApplication.class
+com\example\ingestion_service\config\AppConfig.class
+com\example\ingestion_service\config\KafkaConfig.class
+com\example\ingestion_service\service\IngestionService.class
+com\example\ingestion_service\controller\IngestionController.class
